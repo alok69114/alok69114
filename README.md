@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Alok Kumar! 👋
 
-<!--
-**alok69114/alok69114** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a passionate software developer focused on building clean, efficient, and scalable applications. I enjoy solving complex problems and continuously learning new technologies.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 💻 Currently building projects with **Python**, **JavaScript**, and **TypeScript**.
+- 🛠️ Interested in full-stack development, automation, and API design.
+- 💬 Ask me about web development or script automation.
+- ⚡ Fun fact: I love optimizing workflows to save time.
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+
+| Language / Tool | Focus Areas |
+| :--- | :--- |
+| **Python** | Backend Dev, Data Processing, Scripting |
+| **JavaScript** | Frontend Interactivity, Node.js |
+| **TypeScript** | Type-Safe Web Apps, Scalable Architectures |
+| **Git & GitHub** | Version Control, Collaboration |
